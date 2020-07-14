@@ -8,10 +8,10 @@
 大掃除を兼ねてOSを入れ直した。あくまでメモ程度なものなので、間違えている所が多々あるかもしれない。
 ***
 ### バージョンの確認の仕方(Ubuntu)
-`cat /etc/os-release`
-
-`VERSION="20.04 LTS (Focal Fossa)`
-
+```
+cat /etc/os-release
+VERSION="20.04 LTS (Focal Fossa)
+```
 ### 1:steamCMDのダウンロード
 
 steamCMDを使用してゲームサーバーのデータをダウンロードする為に必要。
