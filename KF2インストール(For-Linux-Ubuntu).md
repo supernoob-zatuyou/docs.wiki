@@ -49,6 +49,7 @@ wgetでカレントディレクトリに保存する。
 **B.インストールディレクトリを設定する。**
 
 `force_install_dir インストールするディレクトリ`
+
 自分のサーバーでは、
 `force_install_dir /home/kf2/kf2-server/`
 
