@@ -1,0 +1,1 @@
+[Home](https://github.com/supernoob-zatuyou/docs/wiki)
