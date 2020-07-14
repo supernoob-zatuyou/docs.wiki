@@ -1,4 +1,4 @@
-# 趣味の備忘録です。
+# メモ帳
 
 ## Killing Floor2 Dedicated Server(for Ubuntu Linux)
 
