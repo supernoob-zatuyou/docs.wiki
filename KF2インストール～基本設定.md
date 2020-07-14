@@ -75,3 +75,11 @@ wgetでカレントディレクトリに保存する。
 問題なく起動できればOK。ゲームを外部に公開する場合はファイアウォール等の設定が必要だが、
 
 とりあえずここで起動までは漕ぎ着けるはず。
+
+
+***
+参考にさせて頂いたwebサイト様等
+
+[ARK: Survival Evolved SteamCMDを使ったサーバーの建て方(Linux)](https://steamcommunity.com/sharedfiles/filedetails/?id=496317928)
+
+[【CentOS7】bedrock_serverをインストール](https://minecraft.server-memo.net/bedrock_server_install/)
