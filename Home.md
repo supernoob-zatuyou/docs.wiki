@@ -7,3 +7,5 @@
 * [サーバー起動オプション](https://github.com/supernoob-zatuyou/docs/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E8%B5%B7%E5%8B%95%E3%82%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3)
 
 ## CSGO
+* source.pythonをサーバーへインストールする
+* コードの作成
