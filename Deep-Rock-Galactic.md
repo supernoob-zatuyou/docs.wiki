@@ -21,7 +21,7 @@
 
 ## ドリラー
 ### CRSPR 火炎放射器 
-![1](http://superdonuts.xyz/pic/CRSPR1.jpg)
+![](http://superdonuts.xyz/pic/CRSPR1.jpg)
 
 ## エンジニア
 
