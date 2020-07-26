@@ -1,1 +1,1 @@
-[Home](https://github.com/supernoob-zatuyou/docs/wiki/Supernoob%E4%B8%A6%E3%81%AE%E6%84%9F%E6%83%B3)
+[Home](https://github.com/supernoob-zatuyou/docs/wiki/Zatuyou_A-wiki)
