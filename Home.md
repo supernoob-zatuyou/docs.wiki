@@ -1,4 +1,4 @@
-# メモ帳
+# めにゅー
 
 ## Killing Floor2 Dedicated Server(for Ubuntu Linux)
 
