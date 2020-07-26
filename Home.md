@@ -1,7 +1,6 @@
 # めにゅー
 
-## [Killing Floor2](https://github.com/supernoob-zatuyou/docs/wiki/KF2)
-
-## CSGO
-* source.pythonをサーバーへインストールする
-* コードの作成
+## ゲーム
+* [Killing Floor2](https://github.com/supernoob-zatuyou/docs/wiki/KF2)
+* [Counter-Strike:Global Offensive](https://github.com/supernoob-zatuyou/docs/wiki/CSGO)
+* [Deep Rock Galactic](https://github.com/supernoob-zatuyou/docs/wiki/Deep-Rock-Galactic)
