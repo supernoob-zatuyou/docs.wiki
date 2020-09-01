@@ -1,1 +1,1 @@
-1
+・[1](https://github.com/supernoob-zatuyou/docs/wiki/1day)
