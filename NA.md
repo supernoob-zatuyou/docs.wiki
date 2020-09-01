@@ -1,1 +1,1 @@
-・[1](https://github.com/supernoob-zatuyou/docs/wiki/1day)
+・[1つめ](https://github.com/supernoob-zatuyou/docs/wiki/1day)
