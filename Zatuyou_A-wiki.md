@@ -7,4 +7,3 @@
 
 ## その他
 * [メモ](https://github.com/supernoob-zatuyou/docs/wiki/%E3%83%A1%E3%83%A2)
-* [NA](https://github.com/supernoob-zatuyou/docs/wiki/NA)
